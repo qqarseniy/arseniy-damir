@@ -1,0 +1,17 @@
+header{
+    background-color: rgb(0, 203, 135);
+    display: block;
+}
+h1{
+}
+
+li{
+    display: flex;
+    flex-direction: column;
+    background-color: antiquewhite;
+    flex-wrap: wrap;
+}
+.ssd{
+    
+
+}
